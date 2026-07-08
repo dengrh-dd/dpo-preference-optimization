@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Model checkpoints
+checkpoints/
+outputs/models/
+
+# Hugging Face cache
+.cache/
+hf_cache/
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/

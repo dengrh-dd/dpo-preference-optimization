@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+trl
+peft
+huggingface_hub
+pandas
+tqdm
+bitsandbytes
+accelerate
